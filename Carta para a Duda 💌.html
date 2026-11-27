@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Uma cartinha pra você 💌</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Quicksand:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg1:#ffe4ec;--bg2:#fff3e8;--card:#fffdf9;--ink:#5a3a44;--accent:#e8587f;--soft:#f7b6c8;--shadow:rgba(232,88,127,.25);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#2a1620;--bg2:#1f1a2b;--card:#33242d;--ink:#f6dde5;--accent:#ff7fa3;--soft:#8a4a60;--shadow:rgba(0,0,0,.4);color-scheme:dark}}
+:root[data-theme="dark"]{--bg1:#2a1620;--bg2:#1f1a2b;--card:#33242d;--ink:#f6dde5;--accent:#ff7fa3;--soft:#8a4a60;--shadow:rgba(0,0,0,.4);color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,var(--bg1),var(--bg2));color:var(--ink);font-family:'Quicksand',system-ui,sans-serif;overflow-x:hidden}
+.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.heart{position:absolute;bottom:-40px;opacity:0;animation:float linear forwards}
+@keyframes float{0%{transform:translateY(0) scale(.6);opacity:0}15%{opacity:.8}100%{transform:translateY(-110vh) scale(1.2);opacity:0}}
+.stage{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px 16px}
+#env{background:none;border:0;cursor:pointer;text-align:center;color:var(--ink);font-family:inherit;transition:transform .6s,opacity .6s}
+#env .mail{font-size:110px;display:block;animation:bob 2.2s ease-in-out infinite;filter:drop-shadow(0 10px 14px var(--shadow))}
+#env .hint{font-family:'Caveat',cursive,sans-serif;font-size:30px;color:var(--accent)}
+@keyframes bob{50%{transform:translateY(-10px) rotate(-3deg)}}
+#env.gone{transform:scale(.4) translateY(-60px);opacity:0;pointer-events:none;position:absolute}
+#letter{display:none;width:100%;max-width:620px;background:var(--card);border-radius:20px;padding:36px 28px 40px;box-shadow:0 18px 50px var(--shadow);border:2px dashed var(--soft);margin:20px 0}
+#letter.show{display:block;animation:rise .9s ease-out}
+@keyframes rise{from{opacity:0;transform:translateY(40px) scale(.96)}to{opacity:1;transform:none}}
+h1{font-family:'Caveat',cursive,sans-serif;font-size:44px;color:var(--accent);margin:0 0 18px;font-weight:700}
+p{font-size:17px;line-height:1.75;margin:0 0 18px;opacity:0;transform:translateY(14px);transition:opacity .8s,transform .8s}
+p.in{opacity:1;transform:none}
+p.big{font-family:'Caveat',cursive,sans-serif;font-size:27px;line-height:1.4;color:var(--accent);font-weight:700;background:color-mix(in srgb,var(--soft) 25%,transparent);padding:14px 16px;border-radius:14px}
+.end{text-align:center;font-family:'Caveat',cursive,sans-serif;font-size:34px;color:var(--accent);margin-top:10px}
+.end button{background:var(--accent);color:#fff;border:0;border-radius:999px;padding:10px 22px;font:inherit;font-size:24px;cursor:pointer;margin-top:8px;box-shadow:0 6px 16px var(--shadow)}
+.end button:active{transform:scale(.95)}
+</style>
+</head>
+<body>
+<div class="hearts" id="hearts"></div>
+<main class="stage">
+  <button id="env" aria-label="Abrir a carta">
+    <span class="mail">💌</span>
+    <span class="hint">toque para abrir</span>
+  </button>
+  <article id="letter">
+    <h1>Minha menina,</h1>
+    <p>Eu queria que você soubesse o quanto eu tenho orgulho de você. E não estou falando apenas das suas conquistas, das suas notas ou de tudo aquilo que você consegue alcançar. Tenho orgulho de você por quem você é, pela sua dedicação, pela sua força e até mesmo por continuar tentando nos dias em que tudo parece difícil demais.</p>
+    <p>Eu sei que às vezes você se cobra muito, que gostaria de ter feito melhor, que algumas coisas não saem como você planejou e que, nesses momentos, acaba esquecendo de reconhecer o quanto já se esforçou. Mas queria que você pudesse se enxergar pelos meus olhos, nem que fosse por alguns segundos. Talvez assim entendesse o quanto é incrível e o quanto eu admiro a pessoa que tenho ao meu lado.</p>
+    <p>Meu amor, uma nota não define sua inteligência, uma prova não determina sua capacidade e um resultado ruim não diminui absolutamente nada do seu valor. Você é muito maior do que qualquer resultado que apareça em um papel. Não deixe um momento ruim fazer você duvidar de tudo de bom que existe em você.</p>
+    <p>Eu não tenho orgulho de você somente quando tudo dá certo. Tenho orgulho quando você tenta, quando insiste, quando enfrenta seus medos e quando encontra forças para continuar mesmo depois de se decepcionar. Tenho orgulho até dos dias em que você não consegue ser tão forte quanto gostaria, porque você também merece carinho quando está cansada.</p>
+    <p>E, se algum dia você esquecer do quanto é capaz, espero conseguir te lembrar. Se duvidar de si mesma, espero que encontre em mim alguém que nunca vai olhar para você como uma decepção. Eu não quero que você carregue o peso de precisar provar alguma coisa para mim.</p>
+    <p>Eu quero estar aqui para aplaudir suas vitórias, abraçar você nas derrotas e acompanhar cada pedacinho do caminho até seus sonhos. Quero ver você conquistando tudo aquilo que deseja e, quando olhar para trás, perceber que cada dificuldade também fez parte da sua história.</p>
+    <p>Eu acredito em você, meu amor. Acredito muito. E espero que, aos pouquinhos, você também aprenda a acreditar em si mesma da maneira que eu acredito.</p>
+    <p class="big">Eu tenho muito orgulho de você, Duda. Muito mais do que consigo colocar em palavras. E espero que nunca confunda um resultado ruim com a pessoa maravilhosa que você é.</p>
+    <p class="end">Eu te amo, minha menina. ❤️<br><button id="more" type="button">receber um abraço 🤗</button></p>
+  </article>
+</main>
+<script>
+var box=document.getElementById('hearts');
+function spawn(n){
+  var e=['💗','💖','💕','🌸','✨'];
+  for(var i=0;i<n;i++){(function(){
+    var h=document.createElement('span');h.className='heart';
+    h.textContent=e[Math.floor(Math.random()*e.length)];
+    h.style.left=Math.random()*100+'%';
+    h.style.fontSize=(16+Math.random()*22)+'px';
+    h.style.animationDuration=(5+Math.random()*5)+'s';
+    h.style.animationDelay=(Math.random()*1.5)+'s';
+    box.appendChild(h);
+    setTimeout(function(){h.remove()},12000);
+  })();}
+}
+var io=new IntersectionObserver(function(es){
+  es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}});
+},{threshold:.25});
+document.getElementById('env').addEventListener('click',function(){
+  this.classList.add('gone');
+  var l=document.getElementById('letter');l.classList.add('show');
+  document.querySelectorAll('#letter p').forEach(function(p){io.observe(p)});
+  spawn(24);
+});
+document.getElementById('more').addEventListener('click',function(){spawn(40)});
+setInterval(function(){spawn(2)},4000);
+</script>
+</body>
+</html>
